@@ -1,41 +1,62 @@
-# Hi there, I'm Said Mohammad Pathaan 👋
+Want a crazy good website? Let's Discuss!
 
-### Computer Science Graduate | Web Developer | Shopify & WordPress Specialist
+GPRM
 
-Welcome to my GitHub profile!
+Support us
+◄ Go Back
+Your Awesome Profile is ready !
 
-I'm a Computer Science graduate from Shaikh Zayed University, Khost, Afghanistan. I enjoy building websites, developing digital solutions, and working with data management systems.
+Copy Code
+Download Markdown File
+Create New
+Need help regarding this? Click here to watch Video.
+PREVIEW
 
-### 🚀 About Me
-- 🎓 Bachelor's Degree in Computer Science
-- 🌐 Experienced in WordPress and Shopify development
-- 💻 Working with Laravel, PHP, MySQL, and SQLite
-- 📊 Experience with data entry, data management, and KoboToolbox
-- 📱 Experience with mobile application projects
-- 💼 Freelance Web Developer working with international clients
+💫 About Me:
+🎓 I’m a Computer Science graduate from Shaikh Zayed University, Khost, Afghanistan.
 
-### 🛠️ Technical Skills
-- **Web Development:** HTML, CSS, JavaScript, PHP, Laravel
-- **CMS & E-commerce:** WordPress, Shopify, Liquid
-- **Databases:** MySQL, SQLite
-- **Data Management:** Microsoft Excel, KoboToolbox
-- **Design Tools:** Figma, Canva, Photoshop
+🔭 I’m currently working on web development projects using WordPress, Shopify, Laravel, and PHP.
 
-### 📌 Featured Project
-**Dental Clinic Management System**
-- Built with Laravel and SQLite
-- Organizes patient records and appointments
-- Designed to support dental clinic management
+🤝 I’m looking to collaborate on web development, e-commerce, and data management projects.
 
-### 🌍 Languages
-- Pashto: Native
-- Dari: Fluent
-- English: Good
+💡 I’m looking to improve my skills in modern web development and mobile application development.
 
-### 📫 Connect With Me
-- **Portfolio:** https://saidmohammadportfolio.netlify.app
-- **LinkedIn:** https://www.linkedin.com/in/said-mohammad-pathaan-739638398
-- **GitHub:** https://github.com/saidmohammadpathaan
+🌱 I’m currently learning and improving my knowledge of web technologies, databases, and digital solutions.
 
----
-*Thanks for visiting my profile! ⭐*
+💬 Ask me about WordPress, Shopify, Laravel, PHP, Data Entry, and KoboToolbox.
+
+⚡ Fun fact: I’ve completed 50+ freelance projects and enjoy solving real-world problems through technology.
+
+🌐 Socials:
+LinkedIn email
+
+💻 Tech Stack:
+C++ HTML5 Java CSS3 Python PHP Ruby JavaScript Dart Azure Netlify Oracle Cloudflare Google Cloud Bootstrap Flutter Laravel Next JS React Router React Native React TailwindCSS WordPress Apache CrateDB Postgres Adobe Adobe Acrobat Reader Adobe After Effects Adobe Audition Adobe Creative Cloud Adobe Dreamweaver Adobe Fonts Adobe Illustrator Adobe InDesign Adobe Lightroom Adobe Photoshop Blender Canva Figma Framer Storybook Matplotlib GitHub Cypress Docker Cisco Portfolio nVIDIA Steam
+
+📊 GitHub Stats:
+
+
+
+
+
+
+🏆 GitHub Trophies
+
+
+✍️ Random Dev Quote
+
+
+🔝 Top Contributed Repo
+
+
+
+
+What to Do Next ? : 
+Copy this Code and Paste it into your GitHub ReadMe file.
+
+
+Hey👋, Can you help us to grow by sharing?
+
+Feedback
+itsvgin@gmail.com
+</> & Crafted with 💛 Vishwa Gaurav
